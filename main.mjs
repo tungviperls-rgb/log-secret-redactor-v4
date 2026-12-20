@@ -8,7 +8,7 @@ import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 // can scan for a literal or a digit run; the email pattern is not: it
 // starts with a greedy character class, so the engine retries it at
 // almost every word character and backtracks through every long token
-// that holds no '@'. So:
+// that turns out to hold no '@'. So:
 //
 //   * Keys: the pattern itself, /(sk|pk|mfk)_[A-Za-z0-9_-]{12,}/g.
 //   * Emails: search only for the part from the '@' on,
